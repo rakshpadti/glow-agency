@@ -1,0 +1,42 @@
+/* Optional Global Enhancements */
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Selection color (premium touch) */
+::selection {
+  background: #ec4899; /* pink-500 */
+  color: white;
+}
+
+/* Scrollbar styling (modern look) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #ec4899, #a855f7);
+  border-radius: 10px;
+}
+
+/* Hide scrollbar for cleaner UI (optional) */
+/* body {
+  overflow-x: hidden;
+} */
+
+/* Image smoothing */
+img {
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+/* Button click feel */
+button:active {
+  transform: scale(0.97);
+}
